@@ -11,8 +11,8 @@
 ## 🛠️ Tech Stack
 
 - **Linguagens:** Python | JavaScript | TypeScript |   
-- **Front-End:** Angular | HTML | CSS  
-- **Back-End:** Flask |   
+- **Front-End:** React | Angular | HTML | CSS  
+- **Back-End:** Flask |  Node.js   
 - **Banco de Dados:** MySQL | PostgreSQL   
 
 ---
