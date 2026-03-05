@@ -1,8 +1,7 @@
 # 👋 Olá , eu sou o Otávio Bonini!
 
 🎓 Estudante de **Engenharia de Software** na **UniSATC** (previsão de conclusão: 2028)  
-💻 Concluí o **Bootcamp Santander 2023 Fullstack**  
-📘 Também finalizei os cursos **Programação em Python do Básico ao Avançado** e **Lógica de Programação**
+
 
 🚀 Apaixonado por **desenvolvimento web**, **automação** e **criação de sistemas inteligentes**
 
@@ -26,9 +25,9 @@
 
 ## 🎮 Um pouco sobre mim
 
-🏋️‍♂️ Gosto de **crossfit, futebol, tecnologia e jogos (especialmente Rocket League)**  
-💬 Falo **inglês avançado** e adoro aprender coisas novas  
-🧠 Sempre em busca de evoluir como desenvolvedor e criador de projetos
+🏋️‍♂️ Gosto de **futebol, tecnologia e jogos (especialmente Rocket League)**  
+💬 Falo **inglês avançado** e gosto de aprender coisas novas  
+🧠 Sempre em busca de evoluir como desenvolvedor
 
 ---
 
