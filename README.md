@@ -1,40 +1,43 @@
-# 👋 Olá , eu sou o Otávio Bonini!
-
-🎓 Estudante de **Engenharia de Software** na **UniSATC** (previsão de conclusão: 2028)  
+# 👋 Olá, eu sou Otávio Bonini!
 
 
-🚀 Apaixonado por **desenvolvimento web**, **automação** e **criação de sistemas inteligentes**
-
----
-
-## 🛠️ Tech Stack
-
-- **Linguagens:** Python | JavaScript | TypeScript |   
-- **Front-End:** React | Angular | HTML | CSS  
-- **Back-End:** Flask |  Node.js   
-- **Banco de Dados:** MySQL | PostgreSQL   
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/otávio-bonini-8436762b4)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/otaviobonini)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:otgbonini@gmail.com)
 
 ---
 
-## 📊 GitHub Stats
+## 🎓 Sobre mim
 
-![Otávio GitHub stats](https://github-readme-stats.vercel.app/api?username=otaviobonini&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=otaviobonini&layout=compact&theme=radical)
-
----
-
-## 🎮 Um pouco sobre mim
-
-🏋️‍♂️ Gosto de **futebol, tecnologia e jogos (especialmente Rocket League)**  
-💬 Falo **inglês avançado** e gosto de aprender coisas novas  
-🧠 Sempre em busca de evoluir como desenvolvedor
+Sou estudante de **Engenharia de Software** na **UniSATC** (previsão de conclusão: 2028).  
+Foco em **desenvolvimento web** e **automação**.  
+Busco constantemente evoluir como desenvolvedor.
 
 ---
 
 
-## 🌎 Onde me encontrar
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/otaviobonini)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=fff)](https://github.com/otaviobonini)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:otgbonini@gmail.com)
+## 📚 Atualmente estudando
+
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+
 
 ---
+
+## 🛠️ Stacks
+
+### Linguagens
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Front-End
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### Back-End
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) | Express
+
+### Banco de Dados
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
